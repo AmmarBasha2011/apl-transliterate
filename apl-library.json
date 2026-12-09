@@ -1,20 +1,20 @@
 {
-  "name": "transliterate",
-  "package": "transliterate",
-  "version": "1.0.0",
-  "title": "مكتبة transliterate — مكتبة transliterate للغة APL للغة APL",
-  "description": "مكتبة transliterate للغة APL. كلمات عربية للغة APL تلف حزمة transliterate.",
-  "entry": "transliterate_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "transliterate"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "transliterate"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-transliterate"
+ "name": "transliterate",
+ "package": "transliterate",
+ "version": "1.0.0",
+ "title": "مكتبة transliterate للغة APL",
+ "description": "مكتبة transliterate للغة APL. كلمات عربية للغة APL تلف حزمة transliterate.",
+ "entry": "transliterate_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "transliterate"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "transliterate"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-transliterate"
 }
