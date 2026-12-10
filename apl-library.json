@@ -3,7 +3,7 @@
  "package": "transliterate",
  "version": "1.0.0",
  "title": "مكتبة transliterate للغة APL",
- "description": "مكتبة transliterate للغة APL. كلمات عربية للغة APL تلف حزمة transliterate.",
+ "description": "نقل الحروف بين الأبجديات في اتجاهين بأسماء عربية: القواعد والسجلات.",
  "entry": "transliterate_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
